@@ -1,7 +1,7 @@
 import CoinCard from "../components/CoinCard";
 import LimitSelector from "../components/LimitSelector";
 import FilterInput from "../components/FilterInput";
-import SortSelector from "../components/sortSelector";
+import SortSelector from "../components/SortSelector";
 
 export default function Homepage({
   coins,
